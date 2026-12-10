@@ -1,0 +1,15 @@
+{
+  "name": "honest-backtest",
+  "owner": { "name": "YOUR_GITHUB_USER" },
+  "metadata": { "description": "Research workflow that keeps trading-strategy backtests honest when an AI agent tests hundreds of variants." },
+  "plugins": [
+    {
+      "name": "honest-backtest-research",
+      "source": "./plugins/honest-backtest-research",
+      "description": "Pre-registration with script hashes, research ledger with trial counter, clean vs burned data, test-the-test on random data, reality checks and a written decision framework for backtests.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["trading", "backtesting", "overfitting", "research", "quant"]
+    }
+  ]
+}
