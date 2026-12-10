@@ -1,6 +1,6 @@
 {
   "name": "honest-backtest",
-  "owner": { "name": "YOUR_GITHUB_USER" },
+  "owner": { "name": "Manuel Roncero Gago" },
   "metadata": { "description": "Research workflow that keeps trading-strategy backtests honest when an AI agent tests hundreds of variants." },
   "plugins": [
     {

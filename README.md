@@ -4,7 +4,7 @@
 
 AI agents make testing free: a thousand strategy variants in an afternoon. The more you try, the better the best one looks by pure luck. This skill turns the agent's speed into an advantage by making every experiment leave a trail, and every claim face data it has never seen.
 
-It came out of a real research project: 21 rounds and ~1,333 variants of a crypto strategy. The best one made 6.3% a year in the backtest and 1.4% a year on 83 coins it had never seen. Read the story: [Medium article](LINK_TO_MEDIUM).
+It came out of a real research project: 21 rounds and ~1,333 variants of a crypto strategy. The best one made 6.3% a year in the backtest and 1.4% a year on 83 coins it had never seen. Read the story: [Medium article](https://medium.com/@mroncerogago/i-let-an-ai-agent-test-1-333-trading-strategy-variants-5b78f48e2f85?sharedUserId=mroncerogago).
 
 ## The seven guardrails
 1. **Hypothesis with a cause.** Who loses money, and why?
@@ -19,13 +19,13 @@ It came out of a real research project: 21 rounds and ~1,333 variants of a crypt
 
 **Claude Code (plugin marketplace):**
 ```
-/plugin marketplace add YOUR_GITHUB_USER/honest-backtest-research
+/plugin marketplace add mronceroo/honest-backtest-research
 /plugin install honest-backtest-research@honest-backtest
 ```
 
 **Any agent (Claude Code, Codex, Cursor…) with the open `skills` CLI:**
 ```
-npx skills add YOUR_GITHUB_USER/honest-backtest-research
+npx skills add mronceroo/honest-backtest-research
 ```
 
 **Manual:** copy `plugins/honest-backtest-research/skills/honest-backtest-research/` to:

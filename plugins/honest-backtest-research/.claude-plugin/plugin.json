@@ -2,7 +2,7 @@
   "name": "honest-backtest-research",
   "description": "Keeps trading-strategy backtests honest when an AI agent can test hundreds of variants: pre-registration, trial counter, clean vs burned data, reality checks.",
   "version": "1.0.0",
-  "author": { "name": "YOUR_GITHUB_USER" },
+  "author": { "name": "Manuel Roncero Gago" },
   "license": "MIT",
   "keywords": ["trading", "backtesting", "overfitting"]
 }
